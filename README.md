@@ -5,7 +5,7 @@ doorway into Reuben Bowlby's documented coaching system.
 
 The method connects a person's intent to an observable task, present-state
 evidence, an authorized next action, and shared review. Its public definition is
-grounded in the approved coaching canon in hummbl-io/coaching, including 13D,
+grounded in the approved coaching canon in hummbl-io/coaching (internal repo — fleet members only), including 13D,
 SENSE, the Physical Task Bridge, and Client as Agent.
 
 The exact upstream commit, source-file hashes, audience declaration, and public

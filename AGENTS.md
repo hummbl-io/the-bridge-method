@@ -5,7 +5,7 @@ This repository owns the public thebridgemethod.net surface.
 ## Content authority
 
 The canonical method source is the approved coaching-system package in the
-private hummbl-io/coaching repository, adopted July 28, 2026. Public copy may
+private hummbl-io/coaching (internal repo — fleet members only) repository, adopted July 28, 2026. Public copy may
 describe its governing loop, 13D, SENSE, Physical Task Bridge, Client as Agent,
 human-flourishing aim, session architecture, and explicit scope boundaries.
 
